@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    .box{
+        position: relative;
+
+    }
+    a{
+        position: absolute;
+        top: 34%;
+        left: 43%;
+        height: 30px;
+        width: 170px;
+        background-image:linear-gradient(90deg,#6d0fe8,#B032FC);
+        border-radius: 20px;
+        border: none;
+        outline: none;
+        color: white;
+        font-size: 15px;
+        font-weight: 600;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-decoration: none;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        display: flex;
+    }
+
+      @media (max-width: 425px) {
+      .box a {
+       width: 140px ;  
+      }
+    }
+      @media (max-width: 320px) {
+      .box a {
+       width: 140px ;
+       position: absolute;
+       left:30%;
+      }
+    }
+
+     a:hover{
+        background-image: linear-gradient(180deg,green);
+    }
+   
+</style>
+<body>
+    
+    <div class="box">
+        <img src="/image/AI-UI.webp" alt="image" height="590vh" width="100%">
+      <a href="speak.html">Start Conversation</a>
+    </div>
+</body>
+</html>

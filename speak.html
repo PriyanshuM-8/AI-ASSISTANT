@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digicoder AI Assistant</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: white;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .outer {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .btn-outer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .img {
+            height: 250px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 20px;
+            font-weight: 700;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-color: white;
+            color: black;
+        }
+
+        button:hover {
+            background-color: #ff004f;
+            color: white;
+        }
+
+        .output {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            font-size: 18px;
+            width: 80%;
+            text-align: center;
+        }
+
+         /* ==== MEDIA QUERIES ==== */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      .img {
+        width: 180px;
+      }
+
+      button {
+        font-size: 1rem;
+        padding: 10px 20px;
+      }
+
+      .output {
+        font-size: 0.95rem;
+        padding: 12px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      .img {
+        width: 150px;
+      }
+
+      button {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+      }
+
+      .output {
+        width: 95%;
+        font-size: 0.9rem;
+      }
+    }
+    </style>
+</head>
+<body>
+
+    <div class="outer">
+        <h1>AI Assistant by Priyanshu</h1>
+        <div class="btn-outer">
+            <img src="/image/logo_iron.gif" alt="AI Logo" class="img">
+            <button id="talk" onclick="handleclick()">Say Something</button>
+            <div class="output" id="out">Say Something...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
